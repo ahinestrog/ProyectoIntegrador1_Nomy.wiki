@@ -1,5 +1,3 @@
-# Product vision
-
 ![](https://drive.google.com/file/d/1dWgPizn5evRMniiCOXVOv3x9aHL_R4Si/view?usp=sharing)
 
 # Product Vision - Structure
