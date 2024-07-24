@@ -8,18 +8,6 @@ and is a [web application]
 that [recommends nearby restaurants and local eateries based on the  
 user's food cravings, complete with menus, prices, and customer  
 reviews].  
-Unlike [Rappi or TripAdvisor],  
-our [service] [provides personalized recommendations through an
-interactive AI character, offering a more engaging and tailored
-experience specifically for finding food based on cravings, and
-highlighting local and lesser-known eateries].
+Unlike [Rappi or TripAdvisor], our [service] [provides personalized recommendations through an interactive AI character, offering a more engaging and tailored experience specifically for finding food based on cravings, and highlighting local and lesser-known eateries].
 
-Is a service for travelers and food enthusiasts who have to find a place
-to eat without knowing the local options. It is called Ñomy and is a
-web application that recommends nearby restaurants and local
-eateries based on the user's food cravings, complete with menus,
-prices, and customer reviews. Unlike Rappi or TripAdvisor, our
-service provides personalized recommendations through an
-interactive AI character, offering a more engaging and tailored
-experience specifically for finding food based on cravings, and
-highlighting local and lesser-known eateries.  [Product Vision Board](https://drive.google.com/file/d/1dWgPizn5evRMniiCOXVOv3x9aHL_R4Si/view?usp=sharing)
+Is a service for travelers and food enthusiasts who have to find a place to eat without knowing the local options. It is called Ñomy and is a web application that recommends nearby restaurants and local eateries based on the user's food cravings, complete with menus, prices, and customer reviews. Unlike Rappi or TripAdvisor, our service provides personalized recommendations through an interactive AI character, offering a more engaging and tailored experience specifically for finding food based on cravings, and highlighting local and lesser-known eateries.  [Product Vision Board](https://drive.google.com/file/d/1dWgPizn5evRMniiCOXVOv3x9aHL_R4Si/view?usp=sharing)
