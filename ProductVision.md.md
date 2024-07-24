@@ -1,5 +1,3 @@
-![](https://drive.google.com/file/d/1dWgPizn5evRMniiCOXVOv3x9aHL_R4Si/view?usp=sharing)
-
 # Product Vision - Structure
 
 Is a [service]  
@@ -24,5 +22,4 @@ prices, and customer reviews. Unlike Rappi or TripAdvisor, our
 service provides personalized recommendations through an
 interactive AI character, offering a more engaging and tailored
 experience specifically for finding food based on cravings, and
-highlighting local and lesser-known eateries.
-
+highlighting local and lesser-known eateries.  [Product Vision Board](https://drive.google.com/file/d/1dWgPizn5evRMniiCOXVOv3x9aHL_R4Si/view?usp=sharing)
