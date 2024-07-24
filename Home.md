@@ -33,3 +33,7 @@ Welcome to the ProyectoIntegrador1_Nomy wiki!
    2. [Retrospective 2](#)
    3. [Retrospective 3](#)
    4. [Retrospective 4](#)
+
+## 2. Activities
+
+   1. [Product vision](ProductVision.md)
