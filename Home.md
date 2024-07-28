@@ -37,4 +37,4 @@ Welcome to the ProyectoIntegrador1_Nomy wiki!
 ## 2. Activities
 
    1. [Product vision](ProductVision.md)
-   2. [ER-Diagram](https://drive.google.com/drive/u/1/folders/16uFv5UPHgU539H3UGxCbzXPlfOyUuhxd)
+   2. [ER-Diagram](https://drive.google.com/file/d/1TQgzgigMdjMSv5mGi0c7aq5XjYGaHli1/view?usp=sharing)
