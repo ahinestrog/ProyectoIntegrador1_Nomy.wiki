@@ -37,3 +37,4 @@ Welcome to the ProyectoIntegrador1_Nomy wiki!
 ## 2. Activities
 
    1. [Product vision](ProductVision.md)
+   2. [ER-Diagram](#)
