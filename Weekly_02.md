@@ -1,11 +1,13 @@
 ### 1. ¿Qué trabajo completaste la semana pasada?
 
-La semana pasada, el equipo de trabajo, realizó una sesión de "brainstorming" para hallar posibles ideas de proyectos y de esa forma poder seleccionar el proyecto a realizar. Además, definimos algunos de los requisitos generales que debería tener el proyecto.
+Una vez realizada la sesión de "Brainstorming" la semana pasada sobre la formulación de los requisitos funcionales del sistema (con un total de 20), esta semana nos dispusimos a corregir y formular de mejor forma los requisitos, apoyándonos en el artículo propuesto en clase y el video de la profesora Paola sobre como establecer requisitos coherentes y con sentido, de acuerdo con el proyecto. De esa forma, se priorizarón los 20 requisitos y se asignaron en el backlog del proyecto en GitHub.
+
+Además, se realizó el taller de Git, GitHub y Django que nos sirvió de introducción sobre como se espera que se trabaje en todo el semestre.
 
 ### 2. ¿Te enfrentaste a algún problema?
 
-Sí, nos enfrentamos al problema de decidir cuál de todas las ideas íbamos a elegir. Para resolverlo, realizamos un análisis de pros y contras de cada idea de proyecto, y conjunta con el soporte del profe pudimos definir una que cumpliera con las exigencias del curso y sobre todo del proyecto.
+Sí, más que todo en la reformulación de varios de los requisitos, pues al ser este proyecto un (MVP) realmente no teníamos muy claro sobre qué cosas realmente teníamos que ponerle el foco, y que otras simplemente desechábamos por tema de tiempo o de recursos.
 
 ### 3. ¿Qué has planeado para esta semana?
 
-Esta semana, hemos planeado concluir la investigación acerca los posibles requisitos generales que podríamos tener que pueda y deba tener nuestro proyecto y documentarlos en el backlog de nuestro repositorio en GitHub.
+Esta semana nos centraremos en profundizar un poco más por nuestra cuenta en los fundamentos de Django, de forma que se nos facilite la comprensión y la gestión del proyecto en general. Además, ir buscando poco a poco sobre como desde ya podemos ir trabajando en algunos de los requisitos que tenemos. 
