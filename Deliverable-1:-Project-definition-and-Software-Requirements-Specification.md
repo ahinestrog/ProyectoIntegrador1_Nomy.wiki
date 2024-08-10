@@ -115,3 +115,9 @@ The design of Ñomy will have to adapt to what these tools allow us to do. This 
 The application must be easy to use for people with different abilities, including those with disabilities. This means that we will have to make sure that the design is accessible, for example, by using colors with good contrast and allowing navigation without the need for a mouse.
 #### **Project Constraints:** 
 We have to take into account the deadlines available to develop Ñomy. This means that some functions could be simplified or postponed for later, concentrating first on what is most important for the website to work well from the beginning.
+
+# 4. Video
+Link YouTube: 
+
+# 5. Project Management
+GitHub Repository: https://github.com/ahinestrog/ProyectoIntegrador1_Nomy 
