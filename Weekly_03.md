@@ -9,3 +9,4 @@ Además, creo que nos afectó muchísimo el no tener clase y que el profe no pud
 
 ### 3. ¿Qué has planeado para esta semana?
 
+Culminar con la entrega del Sprint 01 y hacer un Sprint review tanto como equipo con el profesor, para ver de que forma se podría orientar de mejor forma el proyecto y que las ideas queden un poco más claras y aterrizadas.
