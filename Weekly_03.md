@@ -3,6 +3,9 @@ Una vez teníamos los requisitos en el Backlog del proyecto se hizo una prioriza
 De igual forma, se realizó el template de entrega para el “Deliverable 1” y se agrego al wiki del proyecto en GitHub con el formato markdown correspondiente. Además, todo el equipo en la sesión de la semana se grabó el video correspondiente a la presentación y explicación del proyecto, donde se ilustraron 12 de los 20 requisitos que se tenían en un principio. Esto pues son esos 12 los que se consideran más relevantes y más acorde a lo que se quiere con respecto a la construcción de un MVP (Producto mínimo viable).
 
 ### 2. ¿Te enfrentaste a algún problema?
+Si, de hecho, fueron problemas más logísticos dado que en el equipo se nos dificulto reunirnos y concretar momentos de reunión claros, debido a ello, en cuanto a las ideas que cada uno tenía con respecto a lo que se tenía que poner en diferentes partes del entregable nos resultó un poco difícil en algunas de ellas llegar a un consenso ya que quizás teníamos diferentes visiones. 
 
+Además, creo que nos afectó muchísimo el no tener clase y que el profe no pudiera resolvernos dudas, en su mayoría estructurales, ya que creo que no había quedado claro que se quería que entregásemos en este primer sprint.
 
 ### 3. ¿Qué has planeado para esta semana?
+
