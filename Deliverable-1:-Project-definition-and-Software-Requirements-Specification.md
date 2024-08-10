@@ -43,15 +43,15 @@ Although the protection of user data is a priority, security measures in Ñomy w
 The Ñomy interface will be designed to be accessible and intuitive within the limitations of the MVP (Minimum Viable Product), considering users with different levels of technological experience. No major accessibility efforts are anticipated, but will be taken into account as much as possible, with potential improvements in future versions.
 
 ### 1.4 Definitions
-#### AI (Artificial Intelligence):
+### AI (Artificial Intelligence):
 A branch of computer science that focuses on creating systems and programs capable of performing tasks that normally require human intelligence, such as speech recognition, decision making, problem solving and learning. Artificial intelligence uses algorithms and mathematical models to process data and improve its performance through experience.
-#### API (Application Programming Interface):
+### API (Application Programming Interface):
 A set of functions and procedures that enable the creation of applications that access the features or data of an operating system, application or other service.
-#### HTML (Hypertext Markup Language):
+### HTML (Hypertext Markup Language):
 A markup language used to create and structure content on the web. HTML defines the structure of a web page through the use of tags and attributes, which allow the organization of text, images, links and other multimedia elements.
-#### HTTPS (Hypertext Transfer Protocol Secure):
+### HTTPS (Hypertext Transfer Protocol Secure):
 Internet communication protocol that protects the integrity and confidentiality of user data on computers and websites.
-#### MVP (Minimum Viable Product):
+### MVP (Minimum Viable Product):
 Basic version of a product that includes only the essential functionality needed to satisfy early users and gather valuable feedback for future development. The goal is to launch a product with as little effort and resources as possible to validate an idea in the market and make rapid iterations based on user feedback.
 
 # 2. References
