@@ -56,40 +56,40 @@ Wikipedia. (2024, agosto 10). Inteligencia artificial. https://es.wikipedia.org/
 * IA’s API: To power the AI recommendation engine that provides personalized suggestions based on the user's cravings.
 
 ## 3.2 Functions
-*FR-01: The system should be able to register a user and take that registration towards a database.
-*FR-02: The system should be able to login a user taking the information from a database
-*FR-03: The system could provide the user with the ability to personalize their profile, with data such as where they live, age or food preferences.
-*FR-04: The system shall be able to give the user a text space where they are asked what they want to eat and recommend a place.
-*FR-05: The system shall be able to give the user recommendations about what the user wants to eat.
-*FR-06: The system shall be able to give the user an interactive map to navigate through the available restaurants.
-*FR-07: The system should provide the user a filter to search by distance.
-*FR-08: The system should provide the user a filter to search by price.
-*FR-09: The system should provide the user a filter to search by rating.
-*FR-10: The system could provide the user with the ability to comment reviews and give a restaurant a rating.
-*FR-11: The system should provide the user with a search history about their recent searches.
-*FR-12: The system should provide the user with a reviews history about their recent reviews.
-*FR-13: The system should provide the user with a system of notifications.
-*FR-14: The system shall be able to ask the user about their location and take that information towards the database as well the web.
-*FR-15: The system shall be able to extract information about restaurants from the database to show it in the web page.
-*FR-16: The system should be able to give the user the possibility of marking favorite restaurants.
-*FR-17: The system should be able to offer the user the possibility of making a reservation at a specific time at an available restaurant.
-*FR-18: The system should be able to offer the user the possibility of reporting a bug or a malfunction in the web.
-*FR-19: The system could provide each available restaurant with a mini web page where they can contain the menu and possible promotions.
-*FR-20: The system could provide a points and reward system for the most active users to gain some promotions.
+* FR-01: The system should be able to register a user and take that registration towards a database.
+* FR-02: The system should be able to login a user taking the information from a database
+* FR-03: The system could provide the user with the ability to personalize their profile, with data such as where they live, age or food preferences.
+* FR-04: The system shall be able to give the user a text space where they are asked what they want to eat and recommend a place.
+* FR-05: The system shall be able to give the user recommendations about what the user wants to eat.
+* FR-06: The system shall be able to give the user an interactive map to navigate through the available restaurants.
+* FR-07: The system should provide the user a filter to search by distance.
+* FR-08: The system should provide the user a filter to search by price.
+* FR-09: The system should provide the user a filter to search by rating.
+* FR-10: The system could provide the user with the ability to comment reviews and give a restaurant a rating.
+* FR-11: The system should provide the user with a search history about their recent searches.
+* FR-12: The system should provide the user with a reviews history about their recent reviews.
+* FR-13: The system should provide the user with a system of notifications.
+* FR-14: The system shall be able to ask the user about their location and take that information towards the database as well the web.
+* FR-15: The system shall be able to extract information about restaurants from the database to show it in the web page.
+* FR-16: The system should be able to give the user the possibility of marking favorite restaurants.
+* FR-17: The system should be able to offer the user the possibility of making a reservation at a specific time at an available restaurant.
+* FR-18: The system should be able to offer the user the possibility of reporting a bug or a malfunction in the web.
+* FR-19: The system could provide each available restaurant with a mini web page where they can contain the menu and possible promotions.
+* FR-20: The system could provide a points and reward system for the most active users to gain some promotions.
 
 ## 3.3 Usability Requirements
-*US-01: The web application must be consistent throughout its visual structure, using the same style and color palette.
-*US-02: The web application should load quickly on any device connected to a stable Internet connection.
-*US-03: The web application should provide clear feedback when actions such as adding or deleting a favorite restaurant are performed to confirm that the action was successful.
-*US-04: The web application must control errors by displaying clear and useful messages.
-*US-05: The web application must allow the creation of a habit (such as saving a restaurant as a favorite) within 2 seconds under normal loading conditions.
+* US-01: The web application must be consistent throughout its visual structure, using the same style and color palette.
+* US-02: The web application should load quickly on any device connected to a stable Internet connection.
+* US-03: The web application should provide clear feedback when actions such as adding or deleting a favorite restaurant are performed to confirm that the action was successful.
+* US-04: The web application must control errors by displaying clear and useful messages.
+* US-05: The web application must allow the creation of a habit (such as saving a restaurant as a favorite) within 2 seconds under normal loading conditions.
 
 ## 3.4 Performance Requirements
-*PF-01: The home page should load within 5 seconds after logging in, showing favorite restaurants and their reservation status.
-*PF-02: Changes in habits (such as marking a restaurant as a favorite) should be saved in the database in less than 4 seconds.
-*PF-03: Database queries must return results in less than 1 second to maintain a smooth user experience.
-*PF-04: The application must handle at least 10 restaurant creation, editing or deletion requests per second.
-*PF-05: 80% of requests should have server response times of less than 2 seconds to ensure an acceptable user experience.
+* PF-01: The home page should load within 5 seconds after logging in, showing favorite restaurants and their reservation status.
+* PF-02: Changes in habits (such as marking a restaurant as a favorite) should be saved in the database in less than 4 seconds.
+* PF-03: Database queries must return results in less than 1 second to maintain a smooth user experience.
+* PF-04: The application must handle at least 10 restaurant creation, editing or deletion requests per second.
+* PF-05: 80% of requests should have server response times of less than 2 seconds to ensure an acceptable user experience.
 
 ## 3.5 Logical Database Requirements
 * **DB-01:** The User entity must be related to the Restaurant entity in a many-to-many relationship, allowing a user to have several favorite restaurants.
@@ -99,11 +99,11 @@ Wikipedia. (2024, agosto 10). Inteligencia artificial. https://es.wikipedia.org/
 * **DB-05:** The first iteration of the database must allow for a large number of restaurants to ensure optimal performance.
 
 ## 3.6 Design Constraints
-**Compatibility with Existing Systems:** Ñomy will need to work well with some systems that restaurants already use, such as reservation systems or customer databases. This means that we may need to adapt the application so that it can integrate seamlessly with these older technologies.
-**Regulatory Compliance:** The application must comply with laws and regulations that protect personal data. This requires us to be very careful about how we collect, store and use user data, making sure it is always secure.
-**Online Data Storage:** All important information, such as users' personal data and app activities, should be stored online in a secure location. In addition, we must ensure that this data is always available and backed up to prevent loss.
-**Security Measures:** Ñomy must be a secure application. This means that data must be protected while it is being sent and when it is stored. In addition, we must use secure methods for users to identify themselves in the app and protect against possible cyber attacks.
-**Performance Requirements:** Ñomy must run fast and smoothly, even when many users are using it at the same time. This requires that we optimize the system well so that response times are short and the user experience is smooth.
-**Technical Limitations:** The design of Ñomy will have to adapt to what these tools allow us to do. This could limit some design options and will force us to choose components that are compatible with these technologies.
-**Accessibility for All:** The application must be easy to use for people with different abilities, including those with disabilities. This means that we will have to make sure that the design is accessible, for example, by using colors with good contrast and allowing navigation without the need for a mouse.
-**Project Constraints:** We have to take into account the deadlines available to develop Ñomy. This means that some functions could be simplified or postponed for later, concentrating first on what is most important for the website to work well from the beginning.
+####**Compatibility with Existing Systems:** Ñomy will need to work well with some systems that restaurants already use, such as reservation systems or customer databases. This means that we may need to adapt the application so that it can integrate seamlessly with these older technologies.
+####**Regulatory Compliance:** The application must comply with laws and regulations that protect personal data. This requires us to be very careful about how we collect, store and use user data, making sure it is always secure.
+####**Online Data Storage:** All important information, such as users' personal data and app activities, should be stored online in a secure location. In addition, we must ensure that this data is always available and backed up to prevent loss.
+####**Security Measures:** Ñomy must be a secure application. This means that data must be protected while it is being sent and when it is stored. In addition, we must use secure methods for users to identify themselves in the app and protect against possible cyber attacks.
+####**Performance Requirements:** Ñomy must run fast and smoothly, even when many users are using it at the same time. This requires that we optimize the system well so that response times are short and the user experience is smooth.
+####**Technical Limitations:** The design of Ñomy will have to adapt to what these tools allow us to do. This could limit some design options and will force us to choose components that are compatible with these technologies.
+####**Accessibility for All:** The application must be easy to use for people with different abilities, including those with disabilities. This means that we will have to make sure that the design is accessible, for example, by using colors with good contrast and allowing navigation without the need for a mouse.
+####**Project Constraints:** We have to take into account the deadlines available to develop Ñomy. This means that some functions could be simplified or postponed for later, concentrating first on what is most important for the website to work well from the beginning.
