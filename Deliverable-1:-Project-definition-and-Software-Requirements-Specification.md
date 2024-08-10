@@ -1,5 +1,3 @@
-# Deliverable 1: Project definition and Software Requirements Specification
-
 ## 1. Introduction
 ### 1.1 Purpose
 Describe the purpose of the document and the project it refers to. 
