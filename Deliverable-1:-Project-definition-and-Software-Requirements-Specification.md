@@ -114,21 +114,21 @@ Wikipedia. (2024, agosto 10). Inteligencia artificial. https://es.wikipedia.org/
 * DB-05: The first iteration of the database must allow for a large number of restaurants to ensure optimal performance.
 
 ## 3.6 Design Constraints
-#### **Compatibility with Existing Systems:** 
+### **Compatibility with Existing Systems:** 
 Ñomy will need to work well with some systems that restaurants already use, such as reservation systems or customer databases. This means that we may need to adapt the application so that it can integrate seamlessly with these older technologies.
-#### **Regulatory Compliance:** 
+### **Regulatory Compliance:** 
 The application must comply with laws and regulations that protect personal data. This requires us to be very careful about how we collect, store and use user data, making sure it is always secure.
-#### **Online Data Storage:** 
+### **Online Data Storage:** 
 All important information, such as users' personal data and app activities, should be stored online in a secure location. In addition, we must ensure that this data is always available and backed up to prevent loss.
-#### **Security Measures:** 
+### **Security Measures:** 
 Ñomy must be a secure application. This means that data must be protected while it is being sent and when it is stored. In addition, we must use secure methods for users to identify themselves in the app and protect against possible cyber attacks.
-#### **Performance Requirements:** 
+### **Performance Requirements:** 
 Ñomy must run fast and smoothly, even when many users are using it at the same time. This requires that we optimize the system well so that response times are short and the user experience is smooth.
-#### **Technical Limitations:** 
+### **Technical Limitations:** 
 The design of Ñomy will have to adapt to what these tools allow us to do. This could limit some design options and will force us to choose components that are compatible with these technologies.
-#### **Accessibility for All:** 
+### **Accessibility for All:** 
 The application must be easy to use for people with different abilities, including those with disabilities. This means that we will have to make sure that the design is accessible, for example, by using colors with good contrast and allowing navigation without the need for a mouse.
-#### **Project Constraints:** 
+### **Project Constraints:** 
 We have to take into account the deadlines available to develop Ñomy. This means that some functions could be simplified or postponed for later, concentrating first on what is most important for the website to work well from the beginning.
 
 # 4. Video
