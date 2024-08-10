@@ -22,22 +22,37 @@ The most important connection is the one between Django and mySQL, in which Djan
 #### a) Regulatory policies:
 Ñomy will comply with local and national laws in Colombia related to data protection (such as Law 1581 of 2012 on personal data protection) and food safety. Since it is an MVP (Minimum Viable Product), basic compliance with these regulations will be prioritized, with the possibility of adjustments and improvements in future versions.
 #### b) Hardware limitations:
+Ñomy is designed to run on modern desktop and mobile devices. However, due to the basic nature of the development, performance may not be optimal on older devices or devices with limited software resources, which could influence the way the user views and perceives the web page, either in speed or processing times.
 #### c) Interfaces with other Applications:
+Ñomy will integrate with APIs for user geolocation and AI-powered search engines to provide recommendations based on user request. Because it is an MVP(Minimum Viable Product), the integration will be done in a basic way, and changes or limitations in these APIs could affect the functionality of the web page.
 #### d) Parallel Operation:
+Although Ñomy must handle multiple users performing searches and reservations simultaneously, it is recognized that the ability to process operations in parallel may be limited. These limitations are due to server resources and database optimization in early stages of development.
 #### e) Audit Functions:
+Ñomy will include basic functions to track user activity history, such as searches and bookings. Data integrity and security will remain within the capabilities of what is expected of an MVP (Minimum Viable Product), with the possibility of enhancement in future versions.
 #### f) Control Functions:
+The system will have basic mechanisms to regulate access to the application, manage user permissions and validate entries. These functions will be implemented in a simple way to avoid errors and unauthorized access.
 #### g) Signal Handshake Protocols:
+The application will use standard protocols such as HTTPS to ensure secure data transmission between the client and the server, prioritizing basic security and data transmission settings.
 #### h) Quality Requirements:
+Although reliability is important, expectations are adjusted for Ñomy as an MVP(Minimum Viable Product). It is not expected to maintain a high availability of 99.5%, but a reasonable availability within the current technical constraints. Response times and error rates will be kept within what is acceptable for a product under development, without expecting high-end performance. However, there are two pillars that are considered extremely important, and those are: 1. Clarity and transparency in the data, 2. Clarity and transparency in our security protocols. Therefore, we expect a certain robustness in terms of data processing and security, intensifying efforts to improve our authorization and data processing systems.
 #### i) Criticality of the Application:
+Ñomy is not considered critical from a safety or health standpoint. The reliability of the recommendations and booking system will be basic, focused on meeting the essential needs of the user.
 #### j) Safety and Security Considerations:
+Although the protection of user data is a priority, security measures in Ñomy will be implemented in a simple manner since it is an MVP (Minimum Viable Product). Data encryption and basic authentication will be used, recognizing that vulnerability management may be improved in later versions.
 #### k) Accessibility Considerations:
+The Ñomy interface will be designed to be accessible and intuitive within the limitations of the MVP (Minimum Viable Product), considering users with different levels of technological experience. No major accessibility efforts are anticipated, but will be taken into account as much as possible, with potential improvements in future versions.
 
 ### 1.4 Definitions
 #### AI (Artificial Intelligence):
+A branch of computer science that focuses on creating systems and programs capable of performing tasks that normally require human intelligence, such as speech recognition, decision making, problem solving and learning. Artificial intelligence uses algorithms and mathematical models to process data and improve its performance through experience.
 #### API (Application Programming Interface):
+A set of functions and procedures that enable the creation of applications that access the features or data of an operating system, application or other service.
 #### HTML (Hypertext Markup Language):
+A markup language used to create and structure content on the web. HTML defines the structure of a web page through the use of tags and attributes, which allow the organization of text, images, links and other multimedia elements.
 #### HTTPS (Hypertext Transfer Protocol Secure):
+Internet communication protocol that protects the integrity and confidentiality of user data on computers and websites.
 #### MVP (Minimum Viable Product):
+Basic version of a product that includes only the essential functionality needed to satisfy early users and gather valuable feedback for future development. The goal is to launch a product with as little effort and resources as possible to validate an idea in the market and make rapid iterations based on user feedback.
 
 # 2. References
 Función Pública. (2012, octubre 17). Ley 1581 de 2012: Protección de datos personales en Colombia. https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=49981
@@ -92,11 +107,11 @@ Wikipedia. (2024, agosto 10). Inteligencia artificial. https://es.wikipedia.org/
 * PF-05: 80% of requests should have server response times of less than 2 seconds to ensure an acceptable user experience.
 
 ## 3.5 Logical Database Requirements
-* **DB-01:** The User entity must be related to the Restaurant entity in a many-to-many relationship, allowing a user to have several favorite restaurants.
-* **DB-02:** The relationship between users and meals should be one-to-many, allowing the user to search for a wide variety of meals and to find many restaurants selling the same meal.
-* **DB-03:** The restaurant table must be able to handle a considerable volume of data, due to the frequency with which it will be consulted.
-* **DB-04:** The user should have access to their searches and favorites at all times.
-* **DB-05:** The first iteration of the database must allow for a large number of restaurants to ensure optimal performance.
+* DB-01: The User entity must be related to the Restaurant entity in a many-to-many relationship, allowing a user to have several favorite restaurants.
+* DB-02: The relationship between users and meals should be one-to-many, allowing the user to search for a wide variety of meals and to find many restaurants selling the same meal.
+* DB-03: The restaurant table must be able to handle a considerable volume of data, due to the frequency with which it will be consulted.
+* DB-04: The user should have access to their searches and favorites at all times.
+* DB-05: The first iteration of the database must allow for a large number of restaurants to ensure optimal performance.
 
 ## 3.6 Design Constraints
 #### **Compatibility with Existing Systems:** 
