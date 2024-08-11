@@ -132,7 +132,7 @@ The application must be easy to use for people with different abilities, includi
 We have to take into account the deadlines available to develop Ñomy. This means that some functions could be simplified or postponed for later, concentrating first on what is most important for the website to work well from the beginning.
 
 # 4. Video
-Link YouTube: 
+Link YouTube: https://www.youtube.com/watch?v=g3CBX0OYAvQ 
 
 # 5. Project Management
 GitHub Repository: https://github.com/ahinestrog/ProyectoIntegrador1_Nomy 
