@@ -1,4 +1,4 @@
-#### Alejandro Hinestroza Gómez: 
+## Alejandro Hinestroza Gómez: 
 ### 1. ¿Qué trabajo completaste la semana pasada?
 
 ### 2. ¿Te enfrentaste a algún problema?
