@@ -15,9 +15,15 @@ Para esta semana, que se planea la entrega del sprint 02, se quiere dejar totalm
 ## Samuel Gutiérrez Jaramillo:
 ### 1. ¿Qué trabajo completaste la semana pasada?
 
+En esta semana se discutió con el profesor la manera de implementar el mapa interactivo dentro de nuestra página web por medio de la API de Google Maps, adicional a esto, cada miembro del equipo resolvió varias dudas con el profesor a acerca de los diferentes diagramas a elaborar. En mi caso, empecé a realizar el diagrama que se relaciona con la base de datos, mas conocido como diagrama de modelo relacional. También se avanzó en cuanto al desarrollo del código, implementando nuevas funciones y mejorando su diseño
+
 ### 2. ¿Te enfrentaste a algún problema?
 
+Si, como equipo experimentamos el problema de implementar el mapa interactivo de la API de Google Maps. A mi tambien se me presentaron diversos problemas o dudas que pude aclarar con el profesor para la elaboración del modelo relacional.
+
 ### 3. ¿Qué has planeado para esta semana?
+
+Tenemos planeado seguir avanzando en el código de nuestra página web con la ayuda del docente para implementar estas funciones que nos faltan y así podamos tener esto listo para el Sprint #2. También, cada miembro del equipo terminara su respectivo diagrama que anteriormente fue acordado que se tratara.
 
 
 ## María Clara Medina Gómez:
