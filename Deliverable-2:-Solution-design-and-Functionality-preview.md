@@ -1,7 +1,10 @@
 # 1. Architecture & Data
-## 1.1 Deployment Diagram
-## 1.2 Component Diagram
-## 1.3 Data Model
+### 1.1 Deployment Diagram
+https://drive.google.com/file/d/1-56O3RUh-CtQ77VTUyGGURzoWfnAQyDc/view?usp=sharing
+### 1.2 Component Diagram
+
+### 1.3 Data Model
+https://drive.google.com/file/d/1-5s3g9E7vSAAvlQXJTDRoGOy05fn3i55/view?usp=sharing
 
 # 2. Mockups
 
