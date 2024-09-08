@@ -1,0 +1,28 @@
+## Alejandro Hinestroza Gómez: 
+### 1. ¿Qué trabajo completaste la semana pasada?
+
+Se trabajo en la solución del error del método de login de las funciones que te da ya por default el mismo framework (django) y se logro solucionar. Además, se realizó un método sencillo de logout a través de un botón donde el usuario puede salirse de la sesión. Y entre todo el grupo se trabajo en la implementación del mapa interactivo en la página web, con la API de la librería LeaFlet. 
+
+### 2. ¿Te enfrentaste a algún problema?
+
+Sí, a la hora de estar corrigiendo el método del login estuve mucho tiempo viendo cual era el error y buscando en internet y con tutoriales de YouTube que explicaban como hacerlo revisando que podría estar malo, y eso demando bastante tiempo. Además, aunque en menor medida a la hora de estar en el equipo implementando el mapa presentamos problemas porque el mapa no se acodaba a la página web, así que tardamos un rato en descubrir como lo hacíamos.
+
+### 3. ¿Qué has planeado para esta semana?
+
+Previo a la presentación del sprint en clase planeo hacer como una vista general de lo hicimos, de forma que pueda expresar las ideas de forma clara de cara a la presentación. Además, y esto después de la presentación y el feedback del profesor, ponerme manos a la obra con todo el equipo a corregir los posibles erres y observaciones y hacer un sprint review donde podamos ver como podemos mejorar el proyecto y hacía donde vamos.
+
+
+## Samuel Gutiérrez Jaramillo:
+### 1. ¿Qué trabajo completaste la semana pasada?
+
+### 2. ¿Te enfrentaste a algún problema?
+
+### 3. ¿Qué has planeado para esta semana?
+
+
+## María Clara Medina Gómez:
+### 1. ¿Qué trabajo completaste la semana pasada?
+
+### 2. ¿Te enfrentaste a algún problema?
+
+### 3. ¿Qué has planeado para esta semana?
