@@ -22,7 +22,10 @@ Previo a la presentación del sprint en clase planeo hacer como una vista genera
 
 ## María Clara Medina Gómez:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+Junto con mi equipo, trabajamos en la implementación del mapa interactivo y desarrollamos las funcionalidades de login y registro (sign up). Además, dediqué tiempo a estudiar y prepararme para realizar el "Elevator Pitch" esta semana.
 
 ### 2. ¿Te enfrentaste a algún problema?
+En general, no tuvimos grandes problemas, aunque fue necesario recurrir a tutoriales en YouTube para aprender a implementar el mapa y configurar el registro de restaurantes correctamente.
 
 ### 3. ¿Qué has planeado para esta semana?
+Tengo planeado ingresar los restaurantes en la base de datos, perfeccionar los requisitos establecidos para la segunda entrega, y agregar mejoras visuales para lograr una presentación más atractiva y profesional.
