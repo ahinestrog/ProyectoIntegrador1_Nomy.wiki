@@ -10,10 +10,6 @@ https://drive.google.com/file/d/1-5s3g9E7vSAAvlQXJTDRoGOy05fn3i55/view?usp=shari
 
 # 2. Mockups
 
-# 3. Repository
-## 3.1 Requirements.txt: 
-## 3.2 README file: 
-
-# 4. Video
+# 3. Video
 ### Link video YouTube: 
 
