@@ -30,7 +30,7 @@ Welcome to the ProyectoIntegrador1_Nomy wiki!
 ## 2. Retrospective
  
    1. [Retrospective 1](#)
-   2. [Retrospective 2](retrospective_2)
+   2. [Retrospective 2](Retrospective_2)
    3. [Retrospective 3](#)
    4. [Retrospective 4](#)
 
