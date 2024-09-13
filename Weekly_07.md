@@ -21,7 +21,7 @@ Individualmente, trabaje el diagrama de datos y se logró terminar.
 Si, me enfrente al problema de implementar el mapa dentro del home, primero lo ubicamos en una pagina aparte y luego puede lograr implementar el mapa interactivo de manera correcta en el home con ayuda de tutoriales y con ayuda de chat.
 
 ### 3. ¿Qué has planeado para esta semana?
-Para esta semana tenemos planeado poblar un poco mas los restaurantes
+Para esta semana tenemos planeado poblar un poco mas los restaurantes que puedan aparecer en nuestro mapa interactivo, realizar el video que corresponde a uno de los entregables del sprint 2 y también corregir los diagramas con las recomendaciones proporcionadas por el docente. 
 
 
 ## María Clara Medina Gómez:
