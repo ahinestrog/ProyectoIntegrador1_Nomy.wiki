@@ -14,10 +14,14 @@ Previo a la presentación del sprint en clase planeo hacer como una vista genera
 
 ## Samuel Gutiérrez Jaramillo:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+En general se trabajaron los requisitos requeridos para el sprint 2, adicional a esto, se puedo solucionar el error del login y también se implementó el mapa interactivo en el home, de manera que el mapa pueda mostrar una cierta cantidad de restaurantes con su nombre y su ubicación.
+Individualmente, trabaje el diagrama de datos y se logró terminar.
 
 ### 2. ¿Te enfrentaste a algún problema?
+Si, me enfrente al problema de implementar el mapa dentro del home, primero lo ubicamos en una pagina aparte y luego puede lograr implementar el mapa interactivo de manera correcta en el home con ayuda de tutoriales y con ayuda de chat.
 
 ### 3. ¿Qué has planeado para esta semana?
+Para esta semana tenemos planeado poblar un poco mas los restaurantes
 
 
 ## María Clara Medina Gómez:
