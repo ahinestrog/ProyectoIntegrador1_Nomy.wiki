@@ -7,6 +7,7 @@ https://drive.google.com/file/d/1qVT_TtVXvNgJIyIDBwfRSZkBsy-YUPy0/view?usp=shari
 https://drive.google.com/file/d/1-5s3g9E7vSAAvlQXJTDRoGOy05fn3i55/view?usp=sharing
 
 # 2. Mockups
+https://drive.google.com/file/d/1qY8GS3I0fMDa2C3c_aE6iy1BEnb7NSKl/view?usp=sharing
 
 # 3. Video
 ### Link video YouTube: 
