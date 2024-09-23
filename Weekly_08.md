@@ -26,7 +26,10 @@ Para la próxima semana, se tiene planeado contactar con el profesor y mirar el 
 
 ## María Clara Medina Gómez:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+Durante la semana pasada, trabajé en el diagrama _de High-Level Design _ y en sus correcciones además , en clase, realizamos el Taller 3, donde profundizamos en el uso de la API key de OpenAI con ChatGPT. Este ejercicio nos permitió facilitar la creación de imágenes y descripciones a través de prompts
 
 ### 2. ¿Te enfrentaste a algún problema?
+Al realizar la segunda parte del taller, encontré algunos problemas debido a la confusión en ciertos aspectos.
 
 ### 3. ¿Qué has planeado para esta semana?
+Tenemos planeado agendar una cita con el profesor para resolver algunas dudas y poder avanzar de manera optima  con el resto de requisitos que nos hacen falta 
