@@ -1,6 +1,6 @@
 # 1. Architecture & Data
 ## 1.1 Deployment Diagram
-https://drive.google.com/file/d/1H-6HqhkRndAgKGCfDvqVq1xqz18al8Nr/view?usp=sharing
+
 ## 1.2 Component Diagram
 https://drive.google.com/file/d/1qVT_TtVXvNgJIyIDBwfRSZkBsy-YUPy0/view?usp=sharing
 ## 1.3 Data Model
