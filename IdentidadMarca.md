@@ -1,5 +1,5 @@
-# Logo
+## Logo
 
-# Paleta de colores
+## Paleta de colores
 
-#Visión de marca
+## Visión de marca
