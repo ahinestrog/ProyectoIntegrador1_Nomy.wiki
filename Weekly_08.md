@@ -18,10 +18,13 @@ Para la próxima semana, se tiene planeado contactar con el profesor y mirar el 
 
 ## Samuel Gutiérrez Jaramillo:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+Durante la semana se estuvo realizando el taller 3 que trataba de la aplicación de API key de OpenAi, esto nos permitio aprender como, por medio de este taller pudimos implementar la generacion de imagenes y descripciones para cada pelicula en nuestra pagina web. Así mismo con la ayuda de esto, se implementó otra app dentro del proyecto.
 
 ### 2. ¿Te enfrentaste a algún problema?
+Si, los problemas eran relacionados con la API key, problemas de versiones, etc. De lo cual no pude encontrar solucion y tuve que requerir la ayuda del docente para solucionar dicho error, luego de haber solucionado esto me dispuse a hacer el commit y el push al mi repositorio, allí presente otro problema relacionado con la API key pero se pudo solucionar también con la ayuda del profesor.
 
 ### 3. ¿Qué has planeado para esta semana?
+Para esta semana tenemos pensado solicitar una asesoría con el profesor para solucionar unos errores en cuanto a las rutas de las imágenes ya que muchas de están no cargaban dentro de la pagina, adicional a esto, también se quiere empezar a tratar el tema de recomendaciones y búsquedas.
 
 
 ## María Clara Medina Gómez:
