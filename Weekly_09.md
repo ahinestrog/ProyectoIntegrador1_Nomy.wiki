@@ -13,11 +13,13 @@ Para esta semana dentro del grupo tenemos planeado empezar a trabajar en el sist
 
 ## Samuel Gutiérrez Jaramillo:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+Se ajustaron ciertos errores que teníamos e implementamos una nueva app que es donde se ubicarían los restaurantes con su descripción e imagen, a lo cual no se pudo implementar esto ultimo por problemas con el path de las imágenes generadas por IA.
 
 ### 2. ¿Te enfrentaste a algún problema?
+Si, como mencione en el punto anterior teníamos un problema con la ruta de las imágenes generadas por IA y no se visualizaban en la tarjeta de cada pelicula que es donde se encuentra toda la información de esta.
 
 ### 3. ¿Qué has planeado para esta semana?
-
+Se tiene pensado trabajar las recomendaciones que se realizaran por medio de IA para el usuario, esto por medio de un prompt que este ingresara. Todo esto se realizará con el apoyo de la actividad realizada en el taller 3 y con la similitud de coseno.
 
 ## María Clara Medina Gómez:
 ### 1. ¿Qué trabajo completaste la semana pasada?
