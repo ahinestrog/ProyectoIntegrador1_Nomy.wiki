@@ -12,4 +12,4 @@ https://drive.google.com/file/d/1-5s3g9E7vSAAvlQXJTDRoGOy05fn3i55/view?usp=shari
 
 
 # 3. Video
-### Link video YouTube: 
+### Link video YouTube: https://youtu.be/onlTiTkCFVo?si=syI3YIt5Km5pgrlx 
