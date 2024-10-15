@@ -8,7 +8,8 @@ https://drive.google.com/file/d/1-5s3g9E7vSAAvlQXJTDRoGOy05fn3i55/view?usp=shari
 
 # 2. Corporate Image
 [Logo, Slogan & Color palette](https://github.com/ahinestrog/ProyectoIntegrador1_Nomy/wiki/IdentidadMarca)
-### Screenshots:
+### Screenshot:
+https://drive.google.com/file/d/1mhg0kmqfYUVSTviyNxKFMxL-2iSEUEdC/view?usp=sharing
 
 
 # 3. Video
