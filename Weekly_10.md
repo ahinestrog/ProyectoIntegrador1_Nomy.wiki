@@ -21,7 +21,10 @@ Planeamos empezar a trabajar en el home.html de la página para que podamos incl
 
 ## María Clara Medina Gómez:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+trabajamos en la creacion de las recomendaciones de los restaurantes por medio de un prompt que le ingresa el usuario y que se le eniva a OpenAI para que muestre el restaurante con este filtro 
 
 ### 2. ¿Te enfrentaste a algún problema?
+Como siempre con el manejo de la API key principalmente y el uso de git para hacer los pull y push ya que no dejaba hacerlo bien o de cierta forma aparecian unos mensajes de error en el html 
 
 ### 3. ¿Qué has planeado para esta semana?
+Tenemos planeado mejorar la parte visual del home y que los restaurantes aparezcan en la parte principal y no en una app aparte 
