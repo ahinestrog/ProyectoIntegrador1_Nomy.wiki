@@ -23,7 +23,10 @@ Se tiene pensado trabajar las recomendaciones que se realizaran por medio de IA 
 
 ## María Clara Medina Gómez:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+creamos una nueva app de recomendacion de restaurantes donde estan todos los restaurantes de la base de datos , con su descripcion e imagen generada por la IA
 
 ### 2. ¿Te enfrentaste a algún problema?
+principlamente el problema fue las rutas de las imagenes, ya que esto siempre nos pone un poco de problema junto con el manejo de la API key 
 
 ### 3. ¿Qué has planeado para esta semana?
+Tenemos planeado implementar la recomendacion con base en un prompt que se le da a la IA y se filtran los restaurantes por este prompt
