@@ -8,7 +8,7 @@ En ese orden de ideas, realizamos la retrospectiva del sprint de acuerdo a los c
 No, pues en la preparación del la presentación y ese tipo de cosas no, pero llegamos a la presentación presentando los mismos problemas que ya teníamos desde la semana pasada en cuanto a la implementación. 
 
 ### 3. ¿Qué has planeado para esta semana?
-Incluir más el tema de la identidad de marca dentro de la página, cambiando por ejemplo las markers de los restaurantes en el mapa o incluir en más espacios el tema del logo o cosas por el estilo, y ir hablando con mis compañeros sobre que cambios queremos hacer.
+Incluir más el tema de la identidad de marca dentro de la página, cambiando por ejemplo las markers de los restaurantes en el mapa o incluir en más espacios el tema del logo o cosas por el estilo, y ir hablando con mis compañeros sobre que cambios queremos hacer y/o cambiar.
 
 
 ## Samuel Gutiérrez Jaramillo:
