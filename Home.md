@@ -22,10 +22,10 @@ Welcome to the ProyectoIntegrador1_Nomy wiki!
    9. [Weekly 9: 2024-04-04](Weekly_09)
    10. [Weekly 10: 2024-04-11](Weekly_10)
    11. [Weekly 11: 2024-04-16](Weekly_11)
-   12. [Weekly 12: 2024-04-23](#)
-   13. [Weekly 13: 2024-05-02](#)
-   14. [Weekly 14: 2024-05-07](#)
-   15. [Weekly 15: 2024-05-14](#)
+   12. [Weekly 12: 2024-04-23](Weekly_12)
+   13. [Weekly 13: 2024-05-02](Weekly_13)
+   14. [Weekly 14: 2024-05-07](Weekly_14)
+   15. [Weekly 15: 2024-05-14](Weekly_15)
  
 ## 2. Retrospective
  
