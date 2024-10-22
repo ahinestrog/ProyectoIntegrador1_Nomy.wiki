@@ -21,7 +21,10 @@ Incluir más el tema de la identidad de marca dentro de la página, cambiando po
 
 ## María Clara Medina Gómez:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+Esa semana presentamos en el grupo el Sprint 3, así que nos dedicamos meramente en la presentación de esta.
 
 ### 2. ¿Te enfrentaste a algún problema?
+No , solo le preguntamos al profe sobre los problemas que teníamos de la semana anterior.
 
 ### 3. ¿Qué has planeado para esta semana?
+Tenemos planeado implementar los consejos y cambios que nos propuso el profe para mejorar el funcionamiento y apariencia de la página, como lo de los historiales de búsqueda, el header de la pagina junto con el mapa, y lo de las recomendaciones ponerlas en el home y no en una app aparte.
