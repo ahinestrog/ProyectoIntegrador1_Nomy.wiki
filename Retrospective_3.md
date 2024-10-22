@@ -1,19 +1,20 @@
-### 1. ¿Qué trabajo completaste en el sprint-02?
+### 1. ¿Qué trabajo completaste en el sprint-03?
 
-Durante este sprint se trabajó en los requisitos que en el backlog teníamos propuestos para esta entrega. Se realizó el user login, el user logout utilizando las mismas funciones que te da django de "login","logout" y "authenticate", además, se realizó un pequeño registro de usuario, que lo que hace es registrar en la tabla user del admin a todos los usuarios.
+Durante este sprint se trabajó en los requisitos que en el backlog teníamos propuestos para esta entrega. Se desarrollaron varios requisitos, en cuanto al uso de la inteligencia artificial en el proyecto, utilizamos lo visto en clase y el uso de chatGPT a través de openai, con ello, se desarrolló el chatbot interface + IA al igual que las recomendaciones con inteligencia artificial con toda la lógica de la similitud del coseno y el uso de embeddings en la nueva vista de restaurants, vista creada de forma que fuera intuitiva la búsqueda de restaurantes.
 
-El mapa interactivo que fue otro de los requisitos que se implementó, fue nuestro principal foco en este sprint, pues se quería que el usuario al entrar en la página pueda interactuar con el mapa de la ciudad de Medellín y con todos los restaurantes que estaban dentro de Ñomy. Para ello se utilizó la librería propia de JavaScript LeaFlet y la página web de OpenStreetMap. En el mismo mapa se incluyó lo de catalogar restaurantes como favoritos.
+Por el lado de la identidad de marca, en el home.html y en las demás vistas del proyecto implementamos el logo de la marca e incluimos nuestra paleta de colores de forma que resultara atractivo para el usuario y nos represente más como Ñomy.
 
-Además, se trabajó en toda la parte de estructura y arquitectura de software, esto con la realización de los distintos diagramas (Componentes, despliegue y de datos).
+En el sentido de la funcionalidad del apartado de cuentas de usuario, se implementó el que un usuario pueda darle una calificación (Estrellas) a un restaurante, al igual que un comentario general de como fue su experiencia en el restaurante, esto también se visualiza en la vista de los restaurantes. Además, en el mismo orden de ideas de búsquedas de restaurantes, en la vista de los restaurantes al final del todo, se le concedió la posibilidad de ver su historial de búsquedas de restaurantes.
 
-### 2. ¿Te enfrentaste a algún problema en la realización o entrega del sprint-02?
+### 2. ¿Te enfrentaste a algún problema en la realización o entrega del sprint-03?
+Por el lado de cumplimiento de los requisitos sí, pues hubo un requisito que no pudimos completar que es el filtro de búsquedas de restaurantes de acuerdo a la distancia, precio y ratings, principalmente porque pese a que a cada restaurante le agregamos el tema de las direcciones con coordenadas geo esféricas por temas de tiempo no pudimos terminarlo.
 
-Por el lado del cumplimiento de los requisitos sí, pues hubo dos requisitos que no pudimos completar principalmente porque todavía no se ha implementado el buscador de los restaurantes, y tampoco las recomendaciones a través de el motor de IA, lo que nos imposibilitó la realización de los dos requisitos que quedaron pendientes. Que fueron el de filtrar la búsqueda por distancia, por precio y por rating, y en el que los usuarios pueden dar reviews y ratings a restaurantes.
+Por el lado de la implementación nos enfrentamos a varios problemas con dos de los requisitos que desarrollamos, el historial de usuario, que a la hora de un usuario iniciar sesión y buscar restaurantes en la vista del restaurante no se evidencia nada, pero en esencia lo que se hace es que se hace una búsqueda entre la clave foránea entre la tabla de User (Default en Django) y la tabla de historial de búsqueda. Al igual que con los ratings y reviews que un usuario realiza a un restaurante, pues se hace una búsqueda entre la clave foránea entre restaurantes y usuarios pero esta calificación no se está guardando correctamente. 
 
-Por el lado de la implementación nos enfrentamos a distintos problemas. El primero, a la hora de realizar el login con las funciones de django, pues después de habernos registrados con usuario y contraseña y de que esta información se guardara en la tabla user del admin, nos mostraba un problema de que a la función del login le faltaba el parámetro de “User” que el authenticate ya se encargaba de comprobar en el SQLite.
-El segundo, estuvo enfocado hacía la implementación del mapa interactivo, pues tuvimos algunos problemas a la hora de ponerlo en el home.html del proyecto, ya que en algunas ocasiones nos aparecían cuadros muy grandes o pequeños del mapa, y esto se debía porque debíamos en vez de tenerlo en un contenedor “div” tenerlo en una sección “section” dentro del mismo home.html. 
+### 3. ¿Qué has planeado para la próxima entrega (Sprint-04)?
 
-### 3. ¿Qué has planeado para la próxima entrega (Sprint-03)?
+Integrar más y mejor la identidad de marca en la página, planeamos cambiar las markers de cada uno de los restaurantes en el mapa interactivo a algo que haga mayor referencia a la comida disponible dentro de la página. Al igual que integrar la búsqueda de restaurantes directamente en el home y con el prompt dentro del mapa interactivo y no en la vista de restaurantes lo que creemos que le daría un plus en funcionalidad a la página. 
 
-Se planea continuar con el desarrollo del proyecto empezando primero por los requisitos que quedaron faltando para esta entrega.
-Luego seguiremos con los de la próxima entrega teniendo en cuenta el nivel de dependencia puesto que hay unos requisitos que dependen de otros para poder funcionar correctamente. 
+De esa misma forma, agendar una asesoría con el profe de forma que nos pueda ayudar y a orientar sobre como podríamos solucionar los errores que hemos venido presentando con la implementación de los requisitos de este sprint. 
+
+Por último, se planea continuar con el desarrollo del proyecto empezando primero por los requisitos que quedaron faltando para esta entrega. Luego seguiremos con los de la próxima entrega teniendo en cuenta el nivel de dependencia puesto que hay unos requisitos que dependen de otros para poder funcionar correctamente.
