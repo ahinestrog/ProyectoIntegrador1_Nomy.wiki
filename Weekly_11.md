@@ -21,7 +21,11 @@ Para la próxima semana, tenemos planeado acudir con el profesor y ver que se pu
 
 ## María Clara Medina Gómez:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+Implementamos el sistema de historial de búsqueda del usuario, donde se agrego otra tabla en la base de datos para que se guarde esta info. Además hice el diagrama de despliegue de la pagina que quedo faltando de la entrega anterior , por que se había hecho otro que correspondía para una entrega posterior, y por la parte del diseño implemente los colores de la marca y mejore el diseño visual de la página. 
 
 ### 2. ¿Te enfrentaste a algún problema?
+sin embargo el problema que presenta el historial de búsquedas es que no se esta implementando en la pagina, ya esta el código en el HTML pero no funciona. Por la parte del diagrama de despliegue lo tuve que hacer de nuevo por que estaba incompleto y mal estructurado.
+
 
 ### 3. ¿Qué has planeado para esta semana?
+Esta semana es la presentación del Sprint 3, entonces la idea es prepararnos para esto, tener las dudas claras para hacérselas al profesor y reunirnos con el para que nos explique como pódemo0s solucionar el problema del historial de búsquedas.
