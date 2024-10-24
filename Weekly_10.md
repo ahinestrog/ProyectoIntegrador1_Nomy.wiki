@@ -13,10 +13,13 @@ Planeamos empezar a trabajar en el home.html de la página para que podamos incl
 
 ## Samuel Gutiérrez Jaramillo:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+Se implementó el sistema de recomendaciones apoyándonos en el taller 3 con el uso de embeddings y la ley del coseno, se ingresa un prompt y por medio de OpenAI se devuelve el restaurante mas calificado con respecto a lo ingresado por el usuario.
 
 ### 2. ¿Te enfrentaste a algún problema?
+Si, ya que, se estaban tomando las descripciones de los restaurantes en vez de el título. También presentamos problema con la API Key ya que la deshabilitaban y teníamos que implementar una nueva.
 
 ### 3. ¿Qué has planeado para esta semana?
+Implementar las recomendaciones y búsqueda de restaurantes en el home, específicamente con el buscador que se encuentra debajo del mapa.
 
 
 ## María Clara Medina Gómez:
