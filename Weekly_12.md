@@ -13,10 +13,13 @@ Incluir más el tema de la identidad de marca dentro de la página, cambiando po
 
 ## Samuel Gutiérrez Jaramillo:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+Esta semana fue el sprint número 3, allí se nos dio la retrospectiva de dicha entrega y se hablo con el profesor para hacer unos ajustes a la pagina como cambiar los iconos del mapa e implementar la paleta de colores del proyecto.
 
 ### 2. ¿Te enfrentaste a algún problema?
+Como tal no hubieron nuevos problemas, en el sprint se presentaron los que ya teníamos anteriormente y el profesor nos dio unas recomendaciones para implementar y ajustar la página para que concuerde con los diagramas.
 
 ### 3. ¿Qué has planeado para esta semana?
+Ajustar tanto diagramas como la página con base a las recomendaciones proporcionadas por el profesor, también implementaremos el logo, la paleta de colores y otros pequeños ajustes.
 
 
 ## María Clara Medina Gómez:
