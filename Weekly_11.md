@@ -13,10 +13,13 @@ Para la próxima semana, tenemos planeado acudir con el profesor y ver que se pu
 
 ## Samuel Gutiérrez Jaramillo:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+Se implementó el historial de búsqueda del usuario dentro del código, aunque no se visualice todavía en la pagina, se encuentra en el código creando una nueva tabla para cada usuario que almacenará dicho historial de búsqueda.
 
 ### 2. ¿Te enfrentaste a algún problema?
+Como lo mencione anteriormente, se encuentra implementado en el código pero no esta bien ya que no muestra nada todavía en la página.
 
 ### 3. ¿Qué has planeado para esta semana?
+Prepararnos para el sprint 3, ajustar ciertas cosas con la pagina y los diagramas, adicionalmente también nos reuniremos con el profesor para tratar de solucionar el problema del historial de búsqueda.
 
 
 ## María Clara Medina Gómez:
