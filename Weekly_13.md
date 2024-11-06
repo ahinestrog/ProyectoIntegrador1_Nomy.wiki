@@ -23,7 +23,10 @@ Para la próxima semana dentro del equipo queremos reunirnos con el profesor de 
 
 ## María Clara Medina Gómez:
 ### 1. ¿Qué trabajo completaste la semana pasada?
+Esta semana no avanzamos mucho en el código, sino que nos centramos más en la organización del backlog. En clase, realizamos el taller #4, donde aprendimos a desplegar una página utilizando Google Cloud Platform (GCP) para nuestros proyectos. Sin embargo, aún no hemos implementado esta herramienta en el código, ya que consideramos que lo más conveniente es esperar a tener todos los cambios, mejoras y funcionalidades para el próximo sprint-04 antes de hacerlo.
 
 ### 2. ¿Te enfrentaste a algún problema?
+No realmente ya que hicimos fue lo del taller 4 
 
 ### 3. ¿Qué has planeado para esta semana?
+Para la próxima semana, dentro del equipo, queremos reunirnos con el profesor para que nos pueda orientar sobre los errores que hemos encontrado y cómo podríamos solucionarlos. 
