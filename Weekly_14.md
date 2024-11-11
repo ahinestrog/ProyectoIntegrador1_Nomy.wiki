@@ -7,7 +7,7 @@ La semana en el equipo se trabajo en los errores que presentábamos desde el spr
 
 Sí, pues las calificaciones seguían sin guardarse en la base de datos, y eso la verdad es que se nos ha complicado más de lo previsto, creemos que es un problema en el modelo de restaurante y como estamos guardando las calificaciones, pues las estamos guardando en una tabla aparte y no directamente en los restaurantes, pero los restaurantes tampoco tienen una columna definida en su modelo para almacenar dicha información.
 
-Esperamos que para el sprint-04, ya tener solventado este error.
+Esperamos que para la presentación del sprint-04, ya tener solventado este error.
 
 ### 3. ¿Qué has planeado para esta semana?
 
