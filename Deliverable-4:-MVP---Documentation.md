@@ -13,6 +13,7 @@
 |FR13 - Notifications systems       |The system should provide the user with a system of notifications | Yes
 |FR16 - Marking favorite restaurants by the user | The system should be able to give the user the possibility of marking favorite restaurants | Yes
 |FR17 - reservation system          | The system should be able to offer the user the possibility of making a reservation at a specific time at an available restaurant | Yes
+|FR20 - Points and rewards system   | The system could provide a points and reward system for the most active users to gain some promotions | No
 
 
 # 2. [Infographic](https://www.canva.com/design/DAGWHDkG7fc/TWziBufAgjn-IOKjpXMxrw/edit?utm_content=DAGWHDkG7fc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
