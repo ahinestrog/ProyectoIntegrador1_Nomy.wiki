@@ -15,7 +15,7 @@
 |FR17 - reservation system          | The system should be able to offer the user the possibility of making a reservation at a specific time at an available restaurant | Yes
 
 
-# 2. Infographic
+# 2. [Infographic](https://www.canva.com/design/DAGWHDkG7fc/TWziBufAgjn-IOKjpXMxrw/edit?utm_content=DAGWHDkG7fc&utm_campaign=designshare&utm_medium=link2&utm_source=sharebutton)
 
 # 3. System design
 ## 3.1 [Deployment Diagram](https://drive.google.com/file/d/1Kbj-Obo8t_S8NPELah5UZA-UBdmxqifu/view?usp=sharing)
