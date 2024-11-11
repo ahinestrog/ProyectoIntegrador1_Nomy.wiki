@@ -9,7 +9,7 @@ No, pues una vez identificamos que nos estaba poniendo problema en cuanto al sis
 
 ### 3. ¿Qué has planeado para esta semana?
 
-Esta semana tenemos 
+Esta semana tenemos la presentación final, así que para esta misma semana se planea como tener la retrospectiva del sprint y ver que podemos mejorar para futuras mejoras y futuros proyectos. 
 
 
 ## Samuel Gutiérrez Jaramillo:
