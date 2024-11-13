@@ -29,6 +29,15 @@
 |-----------------------------------|-----------------------------|--------------------------------------|
 
 # 5. Future Work 
+- Full Integration of Functionalities on the Home Page: Centralize all functionalities on the main page with the map, allowing users to view restaurants, perform specific searches, and complete actions directly from the map.
+
+- Geolocated Search: Enable user location detection to automatically suggest nearby restaurants, prioritizing those that match the search term and are closest to the user’s current location.
+
+- Advanced Interactivity on the Map: Allow users to access options like making a reservation, rating the restaurant, and writing a review when selecting a restaurant on the map, all without leaving the map view.
+
+- Personalized User Profile: Create a personalized user area where each user can access their search history, rated restaurants, and reservations, providing a more customized experience and easy access to their past activities.
+
+- Integration with Food Delivery Apps: Explore the possibility of linking Ñomy with food delivery apps so users can order from the available restaurants for delivery, expanding service options.
 
 # 6. [Video]()
 
