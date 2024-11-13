@@ -27,6 +27,7 @@
 
 | Comment / Observation             | Possible improvement action | Improvement implementation (Yes / No)|
 |-----------------------------------|-----------------------------|--------------------------------------|
+|Es una pagina muy creativa que ofrece muy buenos servicios.|Todo esta muy bien.|No.|
 
 # 5. Future Work 
 - Full Integration of Functionalities on the Home Page: Centralize all functionalities on the main page with the map, allowing users to view restaurants, perform specific searches, and complete actions directly from the map.
