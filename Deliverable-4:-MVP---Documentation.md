@@ -31,7 +31,7 @@
 |Una página muy completa y me parece muy bien saber con facilidad dónde reservar.|Ningún cambio.|No, todo está perfecto.|
 |Siendo objetivo, mirando la competencia de plataformas que hay, me atrevería a decir que es una muy buena idea de proyecto que podría marcar la diferencia entre las otras plataformas teniendo claro que se podría implementar algunas otras cosas que posicione la plataforma dentro de las primeras.|Podría mejorar visualmente como en el tema de los colores haciéndola un poco mas llamativa, modificar el nombre.|Si.|
 |Es una buena propuesta que atraería al público, haciendo que la experiencia gastronómica se amplié y se convierta en una motivación a que estos restaurantes y lugares sean mas reconocido y visitados; facilitando un montón a el público la búsqueda.|Adicionaría un botón que amplié el panorama del usuario a la hora de buscar que comer.|Si.|
-|Una página bastante útil para cuando tengo deseo de comer algo y no se a donde ir. Aparte puedo ver opiniones de los demás lo cual me ayuda a seleccionar a que restaurante voy a ir.|Si.|Poder buscar en el mapa algún restaurante específico.|
+|Una página bastante útil para cuando tengo deseo de comer algo y no se a donde ir. Aparte puedo ver opiniones de los demás lo cual me ayuda a seleccionar a que restaurante voy a ir.|Poder buscar en el mapa algún restaurante específico.|Si.|
 
 # 5. Future Work 
 - Full Integration of Functionalities on the Home Page: Centralize all functionalities on the main page with the map, allowing users to view restaurants, perform specific searches, and complete actions directly from the map.
