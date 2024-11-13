@@ -8,7 +8,7 @@
 |FR05 - AI based reccomendations    |The system shall be able to give the user recommendations about what the user wants to eat| Yes
 |FR06 - Interactive map             |The system shall be able to give the user an interactive map to navigate through the available restaurants | Yes
 |FR11 - Search history              |The system should provide the user with a search history about their recent searches | Yes
-|FR07 - Search filter by distance, price and rating | The system should provide the user a filter to search by distance, price and rating | Yes
+|FR07 - Search filter by distance, price and rating | The system should provide the user a filter to search by distance, price and rating | No
 |FR10 - Ratings and reviews         | The system could provide the user with the ability to comment reviews and give a restaurant a rating | Yes
 |FR13 - Notifications systems       |The system should provide the user with a system of notifications | Yes
 |FR16 - Marking favorite restaurants by the user | The system should be able to give the user the possibility of marking favorite restaurants | Yes
