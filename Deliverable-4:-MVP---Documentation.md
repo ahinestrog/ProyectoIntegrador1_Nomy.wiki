@@ -44,7 +44,7 @@
 
 - Integration with Food Delivery Apps: Explore the possibility of linking Ñomy with food delivery apps so users can order from the available restaurants for delivery, expanding service options.
 
-# 6. [Video]()
+# 6. [Video](https://youtu.be/lkqVOxWVcQA)
 
 # 7. Project Management
 ## 7.1. [Backlog](https://github.com/users/ahinestrog/projects/4)
